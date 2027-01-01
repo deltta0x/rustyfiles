@@ -1282,7 +1282,13 @@
       "uninstall": "--uninstall",
       "summary": "Save the last seconds of your screen as a clip.",
       "description": "Keeps a rolling screen and audio replay in memory. Saves clips and recordings to the selected folder. The add-on does not check GitHub for DELTA CLIP updates or upload clips. RustyFiles downloads the package and checks for updates.",
-      "usage": "Open DELTA CLIP to start the replay. Press Alt+F10 to save a clip or Ctrl+Alt+F9 to start or stop recording. Change the hotkeys and save folder in Settings. Remove the add-on in RustyFiles to stop the recorder. Settings remain in %APPDATA%\\delta-clip-rustyfiles and clips remain in Videos\\DELTA CLIP or your chosen folder."
+      "usage": "Open DELTA CLIP to start the replay. Press Alt+F10 to save a clip or Ctrl+Alt+F9 to start or stop recording. Change the hotkeys and save folder in Settings. Remove the add-on in RustyFiles to stop the recorder. Settings remain in %APPDATA%\\delta-clip-rustyfiles and clips remain in Videos\\DELTA CLIP or your chosen folder.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/deltta0x/delta-clip/v1.7.12/docs/record.png",
+        "https://raw.githubusercontent.com/deltta0x/delta-clip/v1.7.12/docs/library.png",
+        "https://raw.githubusercontent.com/deltta0x/delta-clip/v1.7.12/docs/player.png",
+        "https://raw.githubusercontent.com/deltta0x/delta-clip/v1.7.12/docs/settings.png"
+      ]
     }
   ]
 }
